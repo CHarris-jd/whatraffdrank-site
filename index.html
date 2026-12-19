@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Raff Drank — Bar Menu &amp; Off-Menu Cocktail Explorer</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.1);
+      --accent: #b58114;
+      --accent-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #08080a;
+        --card: #161619;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #e3b13a;
+        --accent-text: #0b0b0d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    .bar {
+      height: 8px;
+      width: 160px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #8b3a12, #c96a1c, #e3b13a, #f9d074);
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+    }
+    p.lead {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card ul {
+      margin: 12px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    .card li {
+      margin-bottom: 6px;
+    }
+    .links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    a.button.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="bar"></div>
+    <h1>What Raff Drank</h1>
+    <p class="lead">Scan any bar menu to uncover on-menu cocktails and secret off-menu classics on iPhone and iPad.</p>
+    <div class="card">
+      <p>What Raff Drank turns physical bar menus, tabletop QR codes, and online drink lists into an interactive cocktail guide tailored to what the bar actually stocks behind the counter.</p>
+      <ul>
+        <li>Scan physical menus or QR codes with on-device Vision OCR, or paste a bar's menu URL ahead of time.</li>
+        <li>Switch between <strong>On Menu</strong> drinks and <strong>Off Menu</strong> classics matched to the bar's ingredients.</li>
+        <li>Track multiple bars across your evening, favorite drinks, snap cocktail photos, and review your Night Summary when you call it a night.</li>
+      </ul>
+      <div class="links">
+        <a class="button" href="support.html">Support</a>
+        <a class="button secondary" href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+    <footer>&copy; 2026 What Raff Drank &middot; Intended for adults of legal drinking age.</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — What Raff Drank</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.1);
+      --accent: #b58114;
+      --accent-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #08080a;
+        --card: #161619;
+        --text: #f5f5f7;
+        --muted: #a1a1a6;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #e3b13a;
+        --accent-text: #0b0b0d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    a { color: var(--accent); }
+    nav {
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 22px; font-size: 1.15rem; }
+    a.button {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+    footer { margin-top: 28px; font-size: 0.875rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="index.html">What Raff Drank</a> / Support</nav>
+    <div class="card">
+      <h1>What Raff Drank Support</h1>
+      <p>Need help with What Raff Drank, found a menu that did not parse cleanly, or have a feature request? Open an issue on GitHub and we will respond there.</p>
+      <a class="button" href="https://github.com/CHarris-jd/whatraffdrank-site/issues/new">Report an Issue or Ask a Question</a>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How do I import a bar menu?</h3>
+      <p>Tap <strong>Scan a Menu</strong> (or <strong>Add a Menu</strong>) at the bottom of the screen. Under <strong>Camera &amp; Photos</strong>, snap a photo of a physical menu or QR code or pick one from your Photo Library. Under <strong>Plan Ahead</strong>, paste a bar's website menu URL or tap a preset bar menu.</p>
+
+      <h3>What is the difference between On Menu and Off Menu?</h3>
+      <p><strong>On Menu</strong> lists the cocktails parsed from the bar's menu, grouped by availability. <strong>Off Menu</strong> matches the spirits, liqueurs, and mixers detected on that menu against classic cocktail recipes so you can see classic drinks the bartender can make even if they are not printed.</p>
+
+      <h3>How do I edit a bar name or discard misread items?</h3>
+      <p>Right after scanning, the <strong>Review Menu</strong> screen lets you edit the bar name and uncheck any line items you do not want to import. You can also tap the pencil icon next to the bar name on the main screen at any time.</p>
+
+      <h3>What happens when I tap "Call it a night"?</h3>
+      <p><strong>Call it a night</strong> opens your Night Summary with every bar you scanned, your favorited drinks, and any drink photos you snapped during the evening. Tapping <strong>Done</strong> closes the summary and starts a fresh session.</p>
+
+      <h3>Privacy</h3>
+      <p>What Raff Drank collects no personal data. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+    <footer>&copy; 2026 What Raff Drank</footer>
+  </main>
+</body>
+</html>
